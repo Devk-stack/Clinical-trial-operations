@@ -1,0 +1,1028 @@
+site_id,month,outcome,patient_id,dropped_out
+S01,1,Screen fail,1,0
+S01,2,Screen fail,2,0
+S01,3,Screen fail,3,0
+S01,4,Enrolled,4,0
+S01,4,Enrolled,5,0
+S01,4,Enrolled,6,0
+S01,5,Enrolled,7,0
+S01,7,Enrolled,8,0
+S01,7,Screen fail,9,0
+S01,7,Screen fail,10,0
+S01,8,Enrolled,11,0
+S01,8,Screen fail,12,0
+S01,10,Enrolled,13,0
+S01,11,Enrolled,14,0
+S01,11,Enrolled,15,0
+S01,11,Enrolled,16,0
+S01,11,Screen fail,17,0
+S01,11,Screen fail,18,0
+S01,12,Enrolled,19,0
+S01,12,Enrolled,20,0
+S01,12,Screen fail,21,0
+S01,12,Screen fail,22,0
+S01,12,Screen fail,23,0
+S01,13,Enrolled,24,0
+S01,13,Enrolled,25,0
+S01,13,Enrolled,26,0
+S01,13,Enrolled,27,0
+S02,1,Enrolled,28,0
+S02,2,Enrolled,29,0
+S02,4,Enrolled,30,0
+S02,4,Enrolled,31,0
+S02,5,Enrolled,32,0
+S02,7,Enrolled,33,0
+S02,7,Screen fail,34,0
+S02,7,Screen fail,35,0
+S02,9,Enrolled,36,0
+S02,12,Enrolled,37,1
+S02,13,Enrolled,38,0
+S02,13,Enrolled,39,1
+S02,14,Enrolled,40,0
+S02,14,Enrolled,41,0
+S03,6,Screen fail,42,0
+S03,7,Enrolled,43,1
+S03,8,Screen fail,44,0
+S03,8,Screen fail,45,0
+S03,9,Enrolled,46,0
+S03,10,Enrolled,47,0
+S03,10,Screen fail,48,0
+S03,11,Enrolled,49,0
+S03,11,Enrolled,50,0
+S03,12,Enrolled,51,0
+S03,12,Screen fail,52,0
+S03,14,Enrolled,53,0
+S03,14,Screen fail,54,0
+S04,1,Screen fail,55,0
+S04,2,Screen fail,56,0
+S04,3,Enrolled,57,1
+S04,3,Screen fail,58,0
+S04,4,Enrolled,59,1
+S04,4,Screen fail,60,0
+S04,5,Enrolled,61,0
+S04,5,Screen fail,62,0
+S04,6,Enrolled,63,0
+S04,6,Enrolled,64,1
+S04,6,Screen fail,65,0
+S04,7,Enrolled,66,0
+S04,7,Screen fail,67,0
+S04,7,Screen fail,68,0
+S04,8,Enrolled,69,0
+S04,8,Enrolled,70,0
+S04,8,Screen fail,71,0
+S04,8,Screen fail,72,0
+S04,8,Screen fail,73,0
+S04,9,Screen fail,74,0
+S04,9,Screen fail,75,0
+S04,10,Enrolled,76,0
+S04,10,Enrolled,77,0
+S04,10,Screen fail,78,0
+S04,10,Screen fail,79,0
+S04,12,Enrolled,80,0
+S04,12,Enrolled,81,0
+S04,12,Enrolled,82,0
+S04,12,Screen fail,83,0
+S04,12,Screen fail,84,0
+S04,12,Screen fail,85,0
+S04,13,Enrolled,86,0
+S04,13,Enrolled,87,0
+S04,13,Enrolled,88,0
+S04,13,Screen fail,89,0
+S05,8,Screen fail,90,0
+S05,10,Screen fail,91,0
+S06,5,Screen fail,92,0
+S06,7,Enrolled,93,0
+S06,7,Enrolled,94,0
+S06,7,Screen fail,95,0
+S06,8,Screen fail,96,0
+S06,9,Enrolled,97,0
+S06,9,Screen fail,98,0
+S06,12,Enrolled,99,0
+S06,12,Enrolled,100,0
+S06,12,Enrolled,101,1
+S06,12,Screen fail,102,0
+S06,12,Screen fail,103,0
+S06,13,Screen fail,104,0
+S07,3,Enrolled,105,0
+S07,3,Screen fail,106,0
+S07,4,Screen fail,107,0
+S07,4,Screen fail,108,0
+S07,5,Enrolled,109,0
+S07,5,Enrolled,110,0
+S07,5,Enrolled,111,0
+S07,5,Screen fail,112,0
+S07,5,Screen fail,113,0
+S07,5,Screen fail,114,0
+S07,6,Enrolled,115,0
+S07,6,Enrolled,116,0
+S07,6,Screen fail,117,0
+S07,7,Enrolled,118,0
+S07,7,Enrolled,119,0
+S07,7,Enrolled,120,0
+S07,7,Enrolled,121,0
+S07,7,Screen fail,122,0
+S07,8,Enrolled,123,0
+S07,8,Enrolled,124,0
+S07,8,Enrolled,125,0
+S07,9,Enrolled,126,0
+S07,10,Enrolled,127,0
+S07,10,Screen fail,128,0
+S07,12,Enrolled,129,0
+S07,12,Enrolled,130,0
+S07,12,Screen fail,131,0
+S07,13,Enrolled,132,1
+S07,13,Enrolled,133,0
+S07,14,Enrolled,134,0
+S08,6,Enrolled,135,0
+S08,6,Enrolled,136,0
+S08,6,Enrolled,137,0
+S08,6,Screen fail,138,0
+S08,6,Screen fail,139,0
+S08,7,Enrolled,140,0
+S08,7,Screen fail,141,0
+S08,7,Screen fail,142,0
+S08,8,Enrolled,143,0
+S08,8,Screen fail,144,0
+S08,9,Enrolled,145,0
+S08,9,Screen fail,146,0
+S08,9,Screen fail,147,0
+S08,10,Screen fail,148,0
+S08,11,Enrolled,149,0
+S08,11,Enrolled,150,0
+S08,11,Enrolled,151,0
+S08,11,Enrolled,152,1
+S08,11,Screen fail,153,0
+S08,11,Screen fail,154,0
+S08,11,Screen fail,155,0
+S08,11,Screen fail,156,0
+S08,13,Enrolled,157,0
+S08,14,Enrolled,158,0
+S08,14,Screen fail,159,0
+S09,4,Screen fail,160,0
+S09,5,Enrolled,161,0
+S09,10,Enrolled,162,0
+S09,10,Screen fail,163,0
+S09,13,Enrolled,164,1
+S09,13,Screen fail,165,0
+S10,4,Screen fail,166,0
+S10,5,Screen fail,167,0
+S10,6,Enrolled,168,0
+S10,6,Enrolled,169,0
+S10,7,Enrolled,170,1
+S10,7,Screen fail,171,0
+S10,7,Screen fail,172,0
+S10,8,Enrolled,173,0
+S10,8,Enrolled,174,1
+S10,8,Enrolled,175,0
+S10,8,Screen fail,176,0
+S10,9,Enrolled,177,0
+S10,11,Enrolled,178,1
+S10,11,Enrolled,179,0
+S10,11,Enrolled,180,0
+S10,11,Screen fail,181,0
+S10,12,Screen fail,182,0
+S10,13,Enrolled,183,0
+S10,13,Enrolled,184,0
+S10,13,Screen fail,185,0
+S10,13,Screen fail,186,0
+S11,5,Enrolled,187,0
+S11,5,Screen fail,188,0
+S11,6,Enrolled,189,0
+S11,6,Enrolled,190,0
+S11,6,Screen fail,191,0
+S11,7,Enrolled,192,0
+S11,7,Screen fail,193,0
+S11,7,Screen fail,194,0
+S11,8,Enrolled,195,0
+S11,8,Enrolled,196,0
+S11,8,Enrolled,197,0
+S11,8,Screen fail,198,0
+S11,8,Screen fail,199,0
+S11,9,Enrolled,200,0
+S11,9,Screen fail,201,0
+S11,9,Screen fail,202,0
+S11,10,Enrolled,203,0
+S11,10,Screen fail,204,0
+S11,11,Screen fail,205,0
+S11,13,Enrolled,206,0
+S11,13,Enrolled,207,1
+S11,13,Screen fail,208,0
+S11,13,Screen fail,209,0
+S11,13,Screen fail,210,0
+S11,14,Screen fail,211,0
+S12,8,Screen fail,212,0
+S12,9,Enrolled,213,0
+S12,9,Screen fail,214,0
+S12,10,Screen fail,215,0
+S12,10,Screen fail,216,0
+S12,12,Enrolled,217,0
+S12,12,Enrolled,218,0
+S12,13,Screen fail,219,0
+S12,14,Enrolled,220,0
+S13,3,Enrolled,221,0
+S13,4,Enrolled,222,0
+S13,5,Enrolled,223,0
+S13,5,Enrolled,224,0
+S13,6,Enrolled,225,0
+S13,6,Enrolled,226,0
+S13,6,Enrolled,227,1
+S13,6,Screen fail,228,0
+S13,7,Enrolled,229,0
+S13,9,Screen fail,230,0
+S13,10,Enrolled,231,0
+S13,10,Enrolled,232,1
+S13,14,Enrolled,233,0
+S13,14,Screen fail,234,0
+S14,5,Enrolled,235,0
+S14,5,Screen fail,236,0
+S14,6,Screen fail,237,0
+S14,7,Enrolled,238,1
+S14,7,Screen fail,239,0
+S14,7,Screen fail,240,0
+S14,9,Enrolled,241,0
+S14,9,Enrolled,242,0
+S14,9,Screen fail,243,0
+S14,9,Screen fail,244,0
+S14,9,Screen fail,245,0
+S14,9,Screen fail,246,0
+S14,10,Screen fail,247,0
+S14,11,Enrolled,248,0
+S14,11,Screen fail,249,0
+S14,12,Screen fail,250,0
+S14,13,Enrolled,251,1
+S14,14,Enrolled,252,0
+S14,14,Enrolled,253,0
+S14,14,Screen fail,254,0
+S15,1,Screen fail,255,0
+S15,3,Enrolled,256,0
+S15,3,Screen fail,257,0
+S15,4,Screen fail,258,0
+S15,5,Enrolled,259,0
+S15,6,Enrolled,260,0
+S15,7,Enrolled,261,0
+S15,9,Enrolled,262,0
+S15,10,Screen fail,263,0
+S15,11,Enrolled,264,1
+S15,11,Enrolled,265,0
+S15,12,Enrolled,266,0
+S15,13,Enrolled,267,0
+S15,14,Enrolled,268,0
+S16,2,Screen fail,269,0
+S16,2,Screen fail,270,0
+S16,4,Enrolled,271,0
+S16,5,Enrolled,272,0
+S16,5,Screen fail,273,0
+S16,6,Enrolled,274,0
+S16,6,Screen fail,275,0
+S16,7,Enrolled,276,0
+S16,7,Screen fail,277,0
+S16,8,Enrolled,278,0
+S16,9,Enrolled,279,0
+S16,9,Screen fail,280,0
+S16,10,Enrolled,281,1
+S16,10,Enrolled,282,0
+S16,10,Screen fail,283,0
+S16,10,Screen fail,284,0
+S16,11,Enrolled,285,0
+S16,11,Enrolled,286,0
+S16,11,Enrolled,287,0
+S16,11,Enrolled,288,0
+S16,11,Enrolled,289,0
+S16,11,Screen fail,290,0
+S16,11,Screen fail,291,0
+S16,11,Screen fail,292,0
+S16,11,Screen fail,293,0
+S16,12,Screen fail,294,0
+S16,13,Enrolled,295,0
+S16,13,Screen fail,296,0
+S16,13,Screen fail,297,0
+S16,14,Screen fail,298,0
+S16,14,Screen fail,299,0
+S17,2,Screen fail,300,0
+S17,2,Screen fail,301,0
+S17,2,Screen fail,302,0
+S17,4,Enrolled,303,0
+S17,4,Enrolled,304,0
+S17,4,Screen fail,305,0
+S17,4,Screen fail,306,0
+S17,4,Screen fail,307,0
+S17,5,Enrolled,308,0
+S17,5,Screen fail,309,0
+S17,5,Screen fail,310,0
+S17,8,Enrolled,311,0
+S17,8,Screen fail,312,0
+S17,9,Screen fail,313,0
+S17,11,Enrolled,314,0
+S17,11,Enrolled,315,0
+S17,11,Screen fail,316,0
+S17,11,Screen fail,317,0
+S17,11,Screen fail,318,0
+S17,12,Enrolled,319,0
+S17,12,Screen fail,320,0
+S17,13,Screen fail,321,0
+S17,14,Enrolled,322,0
+S17,14,Screen fail,323,0
+S18,4,Enrolled,324,0
+S18,4,Screen fail,325,0
+S18,6,Enrolled,326,0
+S18,6,Screen fail,327,0
+S18,6,Screen fail,328,0
+S18,7,Enrolled,329,0
+S18,7,Enrolled,330,0
+S18,7,Enrolled,331,0
+S18,7,Screen fail,332,0
+S18,7,Screen fail,333,0
+S18,7,Screen fail,334,0
+S18,8,Enrolled,335,1
+S18,8,Screen fail,336,0
+S18,8,Screen fail,337,0
+S18,9,Enrolled,338,0
+S18,9,Enrolled,339,0
+S18,9,Enrolled,340,0
+S18,9,Screen fail,341,0
+S18,9,Screen fail,342,0
+S18,9,Screen fail,343,0
+S18,9,Screen fail,344,0
+S18,10,Enrolled,345,0
+S18,10,Enrolled,346,0
+S18,10,Enrolled,347,0
+S18,10,Screen fail,348,0
+S18,10,Screen fail,349,0
+S18,10,Screen fail,350,0
+S18,10,Screen fail,351,0
+S18,11,Enrolled,352,0
+S18,11,Enrolled,353,0
+S18,11,Screen fail,354,0
+S18,12,Enrolled,355,0
+S18,12,Enrolled,356,0
+S18,12,Screen fail,357,0
+S18,13,Screen fail,358,0
+S18,13,Screen fail,359,0
+S18,13,Screen fail,360,0
+S18,14,Enrolled,361,1
+S18,14,Enrolled,362,0
+S18,14,Screen fail,363,0
+S18,14,Screen fail,364,0
+S18,14,Screen fail,365,0
+S19,8,Screen fail,366,0
+S19,9,Enrolled,367,0
+S19,9,Screen fail,368,0
+S19,10,Enrolled,369,0
+S19,10,Screen fail,370,0
+S19,13,Enrolled,371,0
+S19,14,Enrolled,372,0
+S19,14,Screen fail,373,0
+S20,4,Screen fail,374,0
+S20,5,Enrolled,375,0
+S20,5,Screen fail,376,0
+S20,6,Screen fail,377,0
+S20,7,Enrolled,378,0
+S20,7,Enrolled,379,0
+S20,8,Enrolled,380,0
+S20,8,Enrolled,381,1
+S20,8,Enrolled,382,0
+S20,8,Screen fail,383,0
+S20,8,Screen fail,384,0
+S20,10,Enrolled,385,0
+S20,10,Enrolled,386,1
+S20,11,Enrolled,387,0
+S20,11,Enrolled,388,0
+S20,12,Enrolled,389,1
+S20,12,Enrolled,390,0
+S20,12,Screen fail,391,0
+S20,13,Enrolled,392,0
+S20,14,Enrolled,393,0
+S21,1,Screen fail,394,0
+S21,3,Enrolled,395,0
+S21,3,Screen fail,396,0
+S21,3,Screen fail,397,0
+S21,4,Enrolled,398,0
+S21,4,Screen fail,399,0
+S21,4,Screen fail,400,0
+S21,6,Screen fail,401,0
+S21,8,Enrolled,402,0
+S21,8,Screen fail,403,0
+S21,9,Enrolled,404,0
+S21,9,Enrolled,405,1
+S21,9,Screen fail,406,0
+S21,11,Enrolled,407,0
+S21,11,Screen fail,408,0
+S21,11,Screen fail,409,0
+S21,13,Enrolled,410,0
+S21,13,Enrolled,411,0
+S21,13,Screen fail,412,0
+S21,13,Screen fail,413,0
+S21,13,Screen fail,414,0
+S21,14,Enrolled,415,0
+S21,14,Enrolled,416,0
+S21,14,Screen fail,417,0
+S21,14,Screen fail,418,0
+S22,8,Screen fail,419,0
+S22,8,Screen fail,420,0
+S22,10,Screen fail,421,0
+S22,11,Screen fail,422,0
+S22,14,Enrolled,423,0
+S22,14,Screen fail,424,0
+S22,14,Screen fail,425,0
+S23,5,Enrolled,426,0
+S23,5,Screen fail,427,0
+S23,5,Screen fail,428,0
+S23,7,Screen fail,429,0
+S23,8,Enrolled,430,0
+S23,8,Screen fail,431,0
+S23,9,Screen fail,432,0
+S23,11,Screen fail,433,0
+S23,12,Screen fail,434,0
+S23,12,Screen fail,435,0
+S23,13,Enrolled,436,0
+S23,13,Screen fail,437,0
+S23,14,Enrolled,438,0
+S24,1,Screen fail,439,0
+S24,2,Screen fail,440,0
+S24,3,Screen fail,441,0
+S24,3,Screen fail,442,0
+S24,4,Enrolled,443,0
+S24,4,Enrolled,444,0
+S24,4,Enrolled,445,1
+S24,4,Screen fail,446,0
+S24,6,Enrolled,447,0
+S24,6,Enrolled,448,0
+S24,7,Screen fail,449,0
+S24,8,Screen fail,450,0
+S24,8,Screen fail,451,0
+S24,9,Screen fail,452,0
+S24,9,Screen fail,453,0
+S24,12,Screen fail,454,0
+S24,13,Enrolled,455,1
+S25,1,Enrolled,456,0
+S25,1,Enrolled,457,0
+S25,1,Screen fail,458,0
+S25,1,Screen fail,459,0
+S25,2,Enrolled,460,0
+S25,2,Enrolled,461,0
+S25,2,Enrolled,462,0
+S25,2,Screen fail,463,0
+S25,2,Screen fail,464,0
+S25,2,Screen fail,465,0
+S25,2,Screen fail,466,0
+S25,2,Screen fail,467,0
+S25,3,Enrolled,468,0
+S25,3,Enrolled,469,0
+S25,4,Enrolled,470,0
+S25,5,Screen fail,471,0
+S25,6,Enrolled,472,0
+S25,6,Screen fail,473,0
+S25,7,Enrolled,474,0
+S25,7,Enrolled,475,0
+S25,7,Screen fail,476,0
+S25,7,Screen fail,477,0
+S25,8,Enrolled,478,0
+S25,8,Enrolled,479,0
+S25,9,Enrolled,480,0
+S25,9,Enrolled,481,1
+S25,9,Screen fail,482,0
+S25,9,Screen fail,483,0
+S25,10,Enrolled,484,0
+S25,10,Screen fail,485,0
+S25,10,Screen fail,486,0
+S25,12,Enrolled,487,0
+S25,12,Screen fail,488,0
+S25,12,Screen fail,489,0
+S25,13,Enrolled,490,0
+S25,13,Screen fail,491,0
+S25,14,Screen fail,492,0
+S25,14,Screen fail,493,0
+S26,2,Screen fail,494,0
+S26,2,Screen fail,495,0
+S26,3,Enrolled,496,0
+S26,4,Enrolled,497,0
+S26,4,Screen fail,498,0
+S26,5,Enrolled,499,0
+S26,5,Screen fail,500,0
+S26,6,Screen fail,501,0
+S26,7,Enrolled,502,1
+S26,7,Enrolled,503,0
+S26,7,Enrolled,504,0
+S26,7,Screen fail,505,0
+S26,7,Screen fail,506,0
+S26,7,Screen fail,507,0
+S26,8,Enrolled,508,0
+S26,8,Enrolled,509,0
+S26,8,Screen fail,510,0
+S26,9,Enrolled,511,1
+S26,9,Screen fail,512,0
+S26,10,Enrolled,513,0
+S26,10,Enrolled,514,1
+S26,10,Screen fail,515,0
+S26,10,Screen fail,516,0
+S26,10,Screen fail,517,0
+S26,11,Enrolled,518,0
+S26,11,Screen fail,519,0
+S26,11,Screen fail,520,0
+S26,12,Enrolled,521,0
+S26,12,Screen fail,522,0
+S26,13,Screen fail,523,0
+S26,13,Screen fail,524,0
+S26,14,Enrolled,525,0
+S26,14,Screen fail,526,0
+S27,8,Enrolled,527,0
+S27,8,Enrolled,528,0
+S27,8,Screen fail,529,0
+S27,9,Enrolled,530,0
+S27,10,Enrolled,531,0
+S27,11,Enrolled,532,0
+S27,11,Enrolled,533,0
+S27,11,Enrolled,534,0
+S27,11,Enrolled,535,0
+S27,11,Screen fail,536,0
+S27,11,Screen fail,537,0
+S27,13,Enrolled,538,0
+S27,13,Enrolled,539,1
+S27,14,Enrolled,540,0
+S27,14,Screen fail,541,0
+S28,7,Enrolled,542,0
+S28,8,Enrolled,543,0
+S28,8,Enrolled,544,0
+S28,8,Screen fail,545,0
+S28,8,Screen fail,546,0
+S28,8,Screen fail,547,0
+S28,9,Screen fail,548,0
+S28,11,Enrolled,549,0
+S28,12,Enrolled,550,1
+S28,12,Screen fail,551,0
+S28,14,Enrolled,552,0
+S28,14,Screen fail,553,0
+S29,6,Screen fail,554,0
+S29,7,Enrolled,555,0
+S29,8,Enrolled,556,0
+S29,8,Screen fail,557,0
+S29,9,Enrolled,558,0
+S29,9,Screen fail,559,0
+S29,10,Screen fail,560,0
+S29,11,Screen fail,561,0
+S29,12,Screen fail,562,0
+S29,14,Enrolled,563,0
+S29,14,Screen fail,564,0
+S30,10,Screen fail,565,0
+S30,11,Screen fail,566,0
+S30,12,Screen fail,567,0
+S30,12,Screen fail,568,0
+S30,13,Enrolled,569,0
+S30,13,Enrolled,570,0
+S30,13,Screen fail,571,0
+S30,14,Enrolled,572,0
+S30,14,Enrolled,573,0
+S30,14,Screen fail,574,0
+S30,14,Screen fail,575,0
+S31,5,Enrolled,576,0
+S31,5,Enrolled,577,0
+S31,5,Enrolled,578,0
+S31,5,Screen fail,579,0
+S31,5,Screen fail,580,0
+S31,5,Screen fail,581,0
+S31,7,Enrolled,582,0
+S31,7,Screen fail,583,0
+S31,8,Enrolled,584,0
+S31,8,Enrolled,585,0
+S31,8,Screen fail,586,0
+S31,9,Enrolled,587,0
+S31,9,Enrolled,588,0
+S31,9,Enrolled,589,0
+S31,9,Enrolled,590,0
+S31,9,Enrolled,591,0
+S31,9,Screen fail,592,0
+S31,9,Screen fail,593,0
+S31,9,Screen fail,594,0
+S31,9,Screen fail,595,0
+S31,9,Screen fail,596,0
+S31,9,Screen fail,597,0
+S31,9,Screen fail,598,0
+S31,10,Screen fail,599,0
+S31,11,Enrolled,600,1
+S31,11,Screen fail,601,0
+S31,12,Enrolled,602,0
+S31,12,Enrolled,603,0
+S31,12,Enrolled,604,0
+S31,12,Screen fail,605,0
+S31,12,Screen fail,606,0
+S31,13,Screen fail,607,0
+S31,14,Enrolled,608,0
+S31,14,Screen fail,609,0
+S31,14,Screen fail,610,0
+S32,8,Enrolled,611,0
+S32,8,Screen fail,612,0
+S32,9,Screen fail,613,0
+S32,10,Enrolled,614,1
+S32,11,Screen fail,615,0
+S32,12,Enrolled,616,0
+S33,4,Enrolled,617,0
+S33,4,Screen fail,618,0
+S33,6,Enrolled,619,0
+S33,7,Screen fail,620,0
+S33,9,Enrolled,621,0
+S33,10,Enrolled,622,0
+S33,10,Enrolled,623,1
+S33,10,Enrolled,624,0
+S33,12,Enrolled,625,0
+S33,12,Enrolled,626,1
+S33,14,Screen fail,627,0
+S33,14,Screen fail,628,0
+S33,14,Screen fail,629,0
+S34,6,Enrolled,630,0
+S34,6,Screen fail,631,0
+S34,6,Screen fail,632,0
+S34,8,Screen fail,633,0
+S34,9,Screen fail,634,0
+S34,11,Screen fail,635,0
+S34,12,Enrolled,636,0
+S34,13,Enrolled,637,0
+S34,13,Screen fail,638,0
+S35,7,Enrolled,639,0
+S35,8,Enrolled,640,0
+S35,8,Screen fail,641,0
+S35,9,Screen fail,642,0
+S35,10,Enrolled,643,0
+S35,10,Enrolled,644,0
+S35,10,Enrolled,645,0
+S35,11,Enrolled,646,0
+S35,11,Enrolled,647,0
+S35,11,Enrolled,648,0
+S35,12,Enrolled,649,0
+S35,12,Enrolled,650,0
+S35,12,Enrolled,651,0
+S35,12,Screen fail,652,0
+S35,12,Screen fail,653,0
+S35,14,Enrolled,654,0
+S35,14,Enrolled,655,0
+S35,14,Screen fail,656,0
+S36,1,Screen fail,657,0
+S36,1,Screen fail,658,0
+S36,4,Enrolled,659,1
+S36,4,Enrolled,660,0
+S36,5,Enrolled,661,0
+S36,5,Enrolled,662,0
+S36,6,Enrolled,663,0
+S36,6,Screen fail,664,0
+S36,8,Enrolled,665,0
+S36,9,Screen fail,666,0
+S36,10,Screen fail,667,0
+S36,10,Screen fail,668,0
+S36,11,Screen fail,669,0
+S36,12,Enrolled,670,0
+S36,12,Enrolled,671,0
+S36,12,Screen fail,672,0
+S36,12,Screen fail,673,0
+S36,13,Screen fail,674,0
+S36,14,Enrolled,675,0
+S36,14,Screen fail,676,0
+S37,7,Screen fail,677,0
+S37,8,Screen fail,678,0
+S37,9,Enrolled,679,0
+S37,10,Enrolled,680,0
+S37,10,Screen fail,681,0
+S37,13,Enrolled,682,0
+S37,13,Enrolled,683,0
+S37,13,Enrolled,684,0
+S37,13,Screen fail,685,0
+S37,13,Screen fail,686,0
+S37,13,Screen fail,687,0
+S38,8,Enrolled,688,0
+S38,8,Screen fail,689,0
+S38,9,Enrolled,690,0
+S38,9,Screen fail,691,0
+S38,12,Enrolled,692,0
+S38,12,Screen fail,693,0
+S38,12,Screen fail,694,0
+S38,13,Enrolled,695,0
+S38,13,Screen fail,696,0
+S38,13,Screen fail,697,0
+S38,14,Enrolled,698,0
+S38,14,Screen fail,699,0
+S38,14,Screen fail,700,0
+S39,8,Enrolled,701,1
+S39,8,Screen fail,702,0
+S39,10,Screen fail,703,0
+S39,11,Screen fail,704,0
+S39,12,Enrolled,705,0
+S39,12,Screen fail,706,0
+S39,13,Screen fail,707,0
+S40,7,Screen fail,708,0
+S40,8,Enrolled,709,0
+S40,9,Enrolled,710,0
+S40,9,Enrolled,711,0
+S40,9,Screen fail,712,0
+S40,9,Screen fail,713,0
+S40,10,Enrolled,714,1
+S40,10,Screen fail,715,0
+S40,10,Screen fail,716,0
+S40,11,Enrolled,717,0
+S40,11,Screen fail,718,0
+S40,11,Screen fail,719,0
+S40,12,Enrolled,720,0
+S40,14,Enrolled,721,0
+S40,14,Screen fail,722,0
+S40,14,Screen fail,723,0
+S41,7,Enrolled,724,0
+S41,8,Enrolled,725,0
+S41,9,Enrolled,726,1
+S41,10,Screen fail,727,0
+S41,11,Enrolled,728,0
+S41,12,Enrolled,729,0
+S41,12,Enrolled,730,0
+S41,12,Screen fail,731,0
+S41,12,Screen fail,732,0
+S41,13,Enrolled,733,0
+S41,13,Screen fail,734,0
+S41,14,Enrolled,735,0
+S41,14,Screen fail,736,0
+S42,2,Enrolled,737,0
+S42,2,Enrolled,738,0
+S42,2,Screen fail,739,0
+S42,2,Screen fail,740,0
+S42,2,Screen fail,741,0
+S42,2,Screen fail,742,0
+S42,3,Enrolled,743,0
+S42,3,Screen fail,744,0
+S42,4,Enrolled,745,0
+S42,4,Enrolled,746,0
+S42,5,Screen fail,747,0
+S42,6,Screen fail,748,0
+S42,8,Screen fail,749,0
+S42,9,Enrolled,750,0
+S42,10,Enrolled,751,0
+S42,11,Enrolled,752,0
+S42,11,Screen fail,753,0
+S42,12,Screen fail,754,0
+S42,13,Enrolled,755,0
+S42,14,Enrolled,756,0
+S42,14,Enrolled,757,1
+S42,14,Enrolled,758,0
+S42,14,Screen fail,759,0
+S42,14,Screen fail,760,0
+S43,7,Enrolled,761,1
+S43,7,Screen fail,762,0
+S43,8,Enrolled,763,0
+S43,9,Enrolled,764,0
+S43,10,Enrolled,765,0
+S43,10,Screen fail,766,0
+S43,11,Enrolled,767,0
+S43,11,Screen fail,768,0
+S43,13,Enrolled,769,0
+S43,13,Enrolled,770,0
+S43,13,Enrolled,771,0
+S43,13,Screen fail,772,0
+S43,13,Screen fail,773,0
+S43,13,Screen fail,774,0
+S43,13,Screen fail,775,0
+S43,14,Enrolled,776,1
+S43,14,Enrolled,777,0
+S43,14,Enrolled,778,0
+S43,14,Screen fail,779,0
+S43,14,Screen fail,780,0
+S43,14,Screen fail,781,0
+S44,4,Enrolled,782,0
+S44,4,Enrolled,783,0
+S44,5,Enrolled,784,0
+S44,7,Enrolled,785,0
+S44,7,Screen fail,786,0
+S44,8,Screen fail,787,0
+S44,9,Enrolled,788,0
+S44,9,Screen fail,789,0
+S44,11,Enrolled,790,0
+S44,12,Screen fail,791,0
+S44,13,Screen fail,792,0
+S44,13,Screen fail,793,0
+S44,13,Screen fail,794,0
+S44,14,Enrolled,795,0
+S44,14,Enrolled,796,1
+S44,14,Screen fail,797,0
+S45,7,Enrolled,798,0
+S45,7,Screen fail,799,0
+S45,8,Screen fail,800,0
+S45,9,Enrolled,801,0
+S45,9,Enrolled,802,0
+S45,10,Enrolled,803,0
+S45,11,Enrolled,804,0
+S45,12,Enrolled,805,0
+S45,12,Enrolled,806,0
+S45,12,Enrolled,807,0
+S45,12,Screen fail,808,0
+S45,13,Enrolled,809,0
+S45,13,Enrolled,810,1
+S45,13,Enrolled,811,1
+S45,14,Enrolled,812,0
+S46,1,Screen fail,813,0
+S46,3,Screen fail,814,0
+S46,4,Enrolled,815,0
+S46,4,Screen fail,816,0
+S46,4,Screen fail,817,0
+S46,5,Enrolled,818,0
+S46,7,Enrolled,819,0
+S46,7,Screen fail,820,0
+S46,9,Enrolled,821,0
+S46,10,Screen fail,822,0
+S46,14,Enrolled,823,0
+S46,14,Enrolled,824,0
+S46,14,Screen fail,825,0
+S47,3,Enrolled,826,1
+S47,3,Screen fail,827,0
+S47,4,Enrolled,828,0
+S47,4,Enrolled,829,0
+S47,4,Screen fail,830,0
+S47,4,Screen fail,831,0
+S47,5,Enrolled,832,0
+S47,5,Enrolled,833,0
+S47,5,Enrolled,834,0
+S47,5,Screen fail,835,0
+S47,5,Screen fail,836,0
+S47,6,Enrolled,837,0
+S47,6,Enrolled,838,0
+S47,6,Screen fail,839,0
+S47,7,Enrolled,840,0
+S47,8,Enrolled,841,0
+S47,8,Enrolled,842,0
+S47,8,Screen fail,843,0
+S47,8,Screen fail,844,0
+S47,9,Enrolled,845,0
+S47,9,Enrolled,846,0
+S47,9,Enrolled,847,0
+S47,9,Screen fail,848,0
+S47,9,Screen fail,849,0
+S47,12,Enrolled,850,0
+S47,12,Screen fail,851,0
+S47,13,Enrolled,852,0
+S47,14,Enrolled,853,0
+S48,8,Enrolled,854,0
+S48,8,Screen fail,855,0
+S48,10,Enrolled,856,0
+S48,10,Screen fail,857,0
+S48,10,Screen fail,858,0
+S48,12,Enrolled,859,1
+S48,13,Screen fail,860,0
+S48,14,Enrolled,861,0
+S49,5,Screen fail,862,0
+S49,7,Enrolled,863,0
+S49,7,Enrolled,864,0
+S49,7,Screen fail,865,0
+S49,7,Screen fail,866,0
+S49,7,Screen fail,867,0
+S49,7,Screen fail,868,0
+S49,9,Enrolled,869,0
+S49,9,Screen fail,870,0
+S49,10,Screen fail,871,0
+S49,12,Screen fail,872,0
+S49,13,Enrolled,873,0
+S49,13,Screen fail,874,0
+S49,13,Screen fail,875,0
+S49,14,Enrolled,876,0
+S49,14,Enrolled,877,0
+S49,14,Screen fail,878,0
+S49,14,Screen fail,879,0
+S50,6,Screen fail,880,0
+S50,6,Screen fail,881,0
+S50,7,Enrolled,882,0
+S50,8,Screen fail,883,0
+S50,9,Screen fail,884,0
+S50,10,Enrolled,885,0
+S50,10,Screen fail,886,0
+S50,10,Screen fail,887,0
+S50,11,Screen fail,888,0
+S50,12,Enrolled,889,0
+S50,13,Screen fail,890,0
+S50,13,Screen fail,891,0
+S50,14,Enrolled,892,0
+S50,14,Screen fail,893,0
+S51,5,Screen fail,894,0
+S51,5,Screen fail,895,0
+S51,6,Screen fail,896,0
+S51,9,Screen fail,897,0
+S51,12,Screen fail,898,0
+S51,14,Enrolled,899,0
+S51,14,Screen fail,900,0
+S52,7,Screen fail,901,0
+S52,8,Screen fail,902,0
+S52,9,Screen fail,903,0
+S52,11,Enrolled,904,0
+S52,11,Screen fail,905,0
+S52,12,Enrolled,906,0
+S52,12,Screen fail,907,0
+S52,13,Screen fail,908,0
+S52,14,Enrolled,909,0
+S52,14,Screen fail,910,0
+S53,7,Screen fail,911,0
+S53,7,Screen fail,912,0
+S53,10,Enrolled,913,0
+S53,11,Enrolled,914,0
+S53,13,Screen fail,915,0
+S53,14,Enrolled,916,0
+S53,14,Screen fail,917,0
+S54,10,Enrolled,918,1
+S54,10,Screen fail,919,0
+S54,12,Enrolled,920,0
+S54,13,Enrolled,921,0
+S54,13,Enrolled,922,0
+S54,13,Screen fail,923,0
+S54,13,Screen fail,924,0
+S54,14,Screen fail,925,0
+S55,7,Screen fail,926,0
+S55,8,Enrolled,927,0
+S55,8,Enrolled,928,0
+S55,8,Screen fail,929,0
+S55,8,Screen fail,930,0
+S55,9,Enrolled,931,1
+S55,9,Enrolled,932,0
+S55,9,Screen fail,933,0
+S55,10,Enrolled,934,0
+S55,10,Enrolled,935,0
+S55,10,Screen fail,936,0
+S55,12,Enrolled,937,0
+S55,13,Enrolled,938,0
+S55,13,Enrolled,939,0
+S55,13,Screen fail,940,0
+S55,13,Screen fail,941,0
+S55,14,Enrolled,942,0
+S56,3,Screen fail,943,0
+S56,4,Enrolled,944,1
+S56,4,Screen fail,945,0
+S56,5,Enrolled,946,0
+S56,5,Screen fail,947,0
+S56,7,Screen fail,948,0
+S56,10,Screen fail,949,0
+S56,12,Screen fail,950,0
+S56,14,Enrolled,951,0
+S56,14,Enrolled,952,0
+S57,1,Enrolled,953,0
+S57,2,Screen fail,954,0
+S57,2,Screen fail,955,0
+S57,3,Screen fail,956,0
+S57,5,Enrolled,957,1
+S57,5,Screen fail,958,0
+S57,6,Enrolled,959,0
+S57,8,Enrolled,960,0
+S57,8,Screen fail,961,0
+S57,8,Screen fail,962,0
+S57,10,Enrolled,963,1
+S57,10,Enrolled,964,0
+S57,11,Screen fail,965,0
+S57,12,Enrolled,966,0
+S57,12,Enrolled,967,0
+S57,12,Screen fail,968,0
+S57,13,Enrolled,969,0
+S58,7,Screen fail,970,0
+S58,7,Screen fail,971,0
+S58,7,Screen fail,972,0
+S58,8,Screen fail,973,0
+S58,8,Screen fail,974,0
+S58,10,Screen fail,975,0
+S58,11,Enrolled,976,0
+S58,12,Screen fail,977,0
+S58,14,Screen fail,978,0
+S59,3,Enrolled,979,0
+S59,3,Enrolled,980,0
+S59,3,Screen fail,981,0
+S59,3,Screen fail,982,0
+S59,4,Enrolled,983,0
+S59,4,Enrolled,984,1
+S59,4,Screen fail,985,0
+S59,5,Enrolled,986,0
+S59,5,Enrolled,987,1
+S59,6,Enrolled,988,1
+S59,6,Screen fail,989,0
+S59,7,Enrolled,990,0
+S59,7,Screen fail,991,0
+S59,8,Enrolled,992,0
+S59,8,Enrolled,993,1
+S59,9,Enrolled,994,0
+S59,9,Screen fail,995,0
+S59,10,Screen fail,996,0
+S59,11,Enrolled,997,0
+S59,12,Enrolled,998,0
+S59,12,Enrolled,999,0
+S59,12,Screen fail,1000,0
+S59,12,Screen fail,1001,0
+S59,13,Enrolled,1002,1
+S59,13,Screen fail,1003,0
+S59,14,Enrolled,1004,0
+S59,14,Enrolled,1005,0
+S59,14,Screen fail,1006,0
+S60,4,Enrolled,1007,0
+S60,5,Enrolled,1008,0
+S60,6,Enrolled,1009,0
+S60,7,Enrolled,1010,1
+S60,7,Enrolled,1011,0
+S60,7,Enrolled,1012,0
+S60,7,Screen fail,1013,0
+S60,7,Screen fail,1014,0
+S60,7,Screen fail,1015,0
+S60,8,Enrolled,1016,0
+S60,8,Enrolled,1017,0
+S60,8,Screen fail,1018,0
+S60,9,Enrolled,1019,0
+S60,10,Enrolled,1020,0
+S60,10,Screen fail,1021,0
+S60,10,Screen fail,1022,0
+S60,12,Enrolled,1023,0
+S60,13,Enrolled,1024,0
+S60,13,Enrolled,1025,0
+S60,13,Screen fail,1026,0
+S60,14,Enrolled,1027,0
