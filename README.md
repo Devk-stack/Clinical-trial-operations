@@ -26,6 +26,10 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 ## What we recommend
 - Reset the timeline with the sponsor now, and add sites plus a rescue plan in parallel to limit the slip.
 - Use the site-risk score in feasibility to choose better sites.
+
+> **[Open the live dashboard](https://devk-stack.github.io/Clinical-trial-operations/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_enrollment_vs_plan.png)
 - Review recruitment support weekly until the gap to plan closes.
 
 > **Data note:** Simulated. Site traits were linked to enrollment in the generator, so the model shows the method, not real drivers. Scenario projections are month-by-month rate arithmetic with stated assumptions: 12 new sites at the average rate after a 3-month activation, and underperformers closing half their gap to target after 2 months.
