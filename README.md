@@ -1,5 +1,9 @@
 # Clinical trial operations: is enrollment on track, and what closes the gap?
 
+> **[Open the live dashboard](https://devk-stack.github.io/Clinical-trial-operations/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_enrollment_vs_plan.png)
+
 > **Simulated data:** all figures in this project are generated for demonstration and clearly do not describe a real organization.
 
 ## The answer
