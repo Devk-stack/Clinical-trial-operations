@@ -19,7 +19,7 @@
 
 ![04 site risk drivers](charts/04_site_risk_drivers.png)
 
-_Interactive dashboard: download `dashboard.html` and open it in any browser (GitHub shows HTML files as code, not as a page)._
+*Interactive dashboard: [open it live](https://devk-stack.github.io/Clinical-trial-operations/dashboard.html) (also in the repo as `dashboard.html`).*
 
 ## What we found
 1. **17 of 60 sites** enroll below half the target rate of 1 patient per active month.
@@ -31,9 +31,6 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 - Reset the timeline with the sponsor now, and add sites plus a rescue plan in parallel to limit the slip.
 - Use the site-risk score in feasibility to choose better sites.
 
-> **[Open the live dashboard](https://devk-stack.github.io/Clinical-trial-operations/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
-
-![Key chart](charts/01_enrollment_vs_plan.png)
 - Review recruitment support weekly until the gap to plan closes.
 
 > **Data note:** Simulated. Site traits were linked to enrollment in the generator, so the model shows the method, not real drivers. Scenario projections are month-by-month rate arithmetic with stated assumptions: 12 new sites at the average rate after a 3-month activation, and underperformers closing half their gap to target after 2 months.
